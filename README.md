@@ -1,3 +1,4 @@
+```python
 while True:
     print("\n===== KALKULATOR SEDERHANA =====")
     print("1. Penjumlahan (+)")
