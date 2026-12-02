@@ -1,4 +1,3 @@
-# Tugas_2_kalkulator
 while True:
     print("\n===== KALKULATOR SEDERHANA =====")
     print("1. Penjumlahan (+)")
